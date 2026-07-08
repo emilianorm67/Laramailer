@@ -1,0 +1,25 @@
+{
+    "name": "emilianorm67/laramailer",
+    "description": "Crea, administra y utiliza plantillas de email con variables personalizables.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "illuminate/support": "^13.0",
+        "illuminate/database": "^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Laramailer\\": "src/",
+            "Laramailer\\Database\\Factories\\": "database/factories/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Laramailer\\LaramailerServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable"
+}
